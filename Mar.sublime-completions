@@ -17,7 +17,7 @@
       "trigger": "type",
       "annotation": "custom type",
       "kind": "snippet",
-      "contents": "type ${1:Name}\n    = ${2:Variant}\n    | ${3:Variant}\n"
+      "contents": "type ${1:Name}\n    = ${2:FirstVariant}\n    | ${3:SecondVariant}\n"
     },
     {
       "trigger": "typealias",
@@ -29,7 +29,7 @@
       "trigger": "case",
       "annotation": "case expression",
       "kind": "snippet",
-      "contents": "case ${1:expr} of\n    ${2:pattern} ->\n        $0\n\n    _ ->\n        ${3:fallback}"
+      "contents": "case ${1:expr} of\n    ${2:Pattern} ->\n        $0\n\n    _ ->\n        ${3:fallback}"
     },
     {
       "trigger": "if",
