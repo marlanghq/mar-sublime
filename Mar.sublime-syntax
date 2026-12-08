@@ -1,6 +1,6 @@
 %YAML 1.2
 ---
-# Syntax highlighting for Mar — a friendly Hindley-Milner functional
+# Syntax highlighting for Mar, a friendly Hindley-Milner functional
 # language for fullstack apps. See https://mar-lang.dev.
 #
 # Mar takes its shape from Elm: `module ... exposing (...)` headers,
@@ -78,12 +78,12 @@ contexts:
         2: entity.name.type.mar
 
   top_level_signatures:
-    # `name : Type` — function/value signature at column 0.
+    # `name : Type`: a function or value signature at column 0.
     - match: '^({{lower_ident}})\s*(:)(?!:)'
       captures:
         1: entity.name.function.mar
         2: keyword.operator.type-annotation.mar
-    # `name args = ...` — function/value definition at column 0.
+    # `name args = ...`: a function or value definition at column 0.
     - match: '^({{lower_ident}})\b'
       captures:
         1: entity.name.function.mar
@@ -176,7 +176,7 @@ contexts:
       captures:
         1: entity.name.namespace.mar
         2: storage.type.mar
-    # Bare upper-case identifier — type or constructor.
+    # A bare upper-case identifier: a type or a constructor.
     - match: '\b{{upper_ident}}\b'
       scope: storage.type.mar
     # Record-field access (`record.field`).

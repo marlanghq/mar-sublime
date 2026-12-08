@@ -6,8 +6,8 @@ For full language support (diagnostics, hover, completion, go-to-definition, for
 
 ## Included
 
-- `Mar.sublime-syntax` — highlights modules, imports, type declarations, pattern matching, lambdas, records, lists, and string/char/number literals.
-- `Mar.sublime-completions` — snippets for the common Mar idioms: `module`, `type`, `type alias`, `case`, `if`, `let`, full MVU `page`, Entity, Service, `App.fullstack`, `Auth.config`, UI primitives, and more.
+- `Mar.sublime-syntax` highlights modules, imports, type declarations, pattern matching, lambdas, records, lists, and string/char/number literals.
+- `Mar.sublime-completions` has snippets for the common Mar idioms: `module`, `type`, `type alias`, `case`, `if`, `let`, full MVU `page`, Entity, Service, `App.fullstack`, `Auth.config`, UI primitives, and more.
 
 ## Installation
 
